@@ -13,6 +13,6 @@ The video is **one-shot**: one prompt and one generation, with no retries and no
 
 https://github.com/user-attachments/assets/e1d336a3-5ec6-447f-bee1-7304e7c0b89c
 
-File in the repo: [muse_2_video_ski_gh.mp4](muse_2_video_ski_gh.mp4) (24 s, 1280×720, 24 fps, with audio, 5.9 MB)
+File in the repo: [muse_video_2_ski_gh.mp4](muse_video_2_ski_gh.mp4) (24 s, 1280×720, 24 fps, with audio, 5.9 MB)
 
 The file is a compressed copy of the original output (47.2 MB): H.264 CRF 28, AAC 96 kbps, `+faststart`.
